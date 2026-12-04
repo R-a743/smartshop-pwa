@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f97316">
+    <meta name="description" content="Lezzetli tarifleri keşfet, ara ve incele.">
+    <title>RecipeBook - Tarif Defterim</title>
+    
+<link rel="icon" type="image/png" href="./icons/icon-256.png">
+    <link rel="manifest" href="./manifest.json">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>🍳 RecipeBook</h1>
+        <p>Bugün ne pişiriyoruz?</p>
+    </header>
+
+    <main class="container">
+
+        <section class="search-area">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Tarif ara..."
+            >
+
+           <select id="categoryFilter">
+    <option value="">Tüm kategoriler</option>
+</select>
+
+            <button id="refreshBtn">🔄 Tarifleri Yenile</button>
+        </section>
+
+        <p id="message">Tarifler yükleniyor...</p>
+
+        <section id="recipeList" class="recipe-list"></section>
+
+        <section id="detailView" hidden>
+            <button id="backBtn">← Tariflere Dön</button>
+            <div id="recipeDetail"></div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>RecipeBook PWA © 2026</p>
+    </footer>
+
+    <script src="./js/app.js"></script>
+</body>
+</html>
