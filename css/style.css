@@ -260,3 +260,30 @@ body.dark-theme select {
     background: #25253b !important;
     color: white !important;
 }
+
+.extra-app {
+    margin-top: 25px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    text-align: center;
+}
+
+.extra-app h2 {
+    margin-bottom: 10px;
+}
+
+.extra-app a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 20px;
+    background: #f97316;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.extra-app a:hover {
+    background: #ea580c;
+}
